@@ -23,7 +23,7 @@
 
     <div class="lp-actions">
         <a href="{{ url_for('register') }}" class="lp-button">Create free account</a>
-        <a href="#how-it-works" class="lp-button">See how it works</a>
+        <button type="button" class="lp-button" id="video-open" aria-haspopup="dialog">See how it works</button>
     </div>
 
     <div class="lp-preview">
@@ -62,9 +62,18 @@
             </div>
         </div>
     </div>
-
-    <span id="how-it-works" class="lp-anchor"></span>
 </section>
+
+<dialog class="lp-modal" id="video-modal" aria-labelledby="video-modal-title"
+        data-video-src="https://www.youtube.com/embed/fEX10Jg3kn4?autoplay=1&amp;mute=1&amp;controls=1&amp;playsinline=1&amp;rel=0">
+    <div class="lp-modal-content">
+        <div class="lp-modal-header">
+            <h2 class="lp-modal-title" id="video-modal-title">How to track your spending</h2>
+            <button type="button" class="lp-modal-close" aria-label="Close video">&times;</button>
+        </div>
+        <div class="lp-modal-video"></div>
+    </div>
+</dialog>
 
 <section class="features">
     <div class="features-inner">
