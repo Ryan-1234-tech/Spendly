@@ -36,7 +36,7 @@
             <p class="footer-copy">Track every rupee. Own your finances.</p>
             {% if request.endpoint == 'landing' %}
             <p class="footer-copy">
-                <a href="#">Terms and Conditions</a> ·
+                <a href="{{ url_for('terms') }}">Terms and Conditions</a> ·
                 <a href="#">Privacy Policy</a>
             </p>
             {% endif %}
